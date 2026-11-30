@@ -1,0 +1,76 @@
+{
+ "A_ds004636": {
+  "participants": 105,
+  "runs": {
+   "1": 104,
+   "2": 1
+  },
+  "median": {
+   "runs": 1.0,
+   "trials": 125.0,
+   "failed": 24.0,
+   "successful": 26.0,
+   "f_k1": 8.0,
+   "s_k1": 8.0,
+   "g_k1": 23.0,
+   "f_k2": 3.0,
+   "s_k2": 3.0,
+   "f_change": 4.0,
+   "s_change": 4.0
+  },
+  "minimum": {
+   "runs": 1,
+   "trials": 123,
+   "failed": 3,
+   "successful": 21,
+   "f_k1": 0,
+   "s_k1": 0,
+   "g_k1": 4,
+   "f_k2": 0,
+   "s_k2": 0,
+   "f_change": 0,
+   "s_change": 0
+  },
+  "p_respond_median": 0.48,
+  "eligible_k1": 104,
+  "eligible_change": 80,
+  "eligible_k2": 80
+ },
+ "B_ds000030": {
+  "participants": 127,
+  "runs": {
+   "2": 126,
+   "1": 1
+  },
+  "median": {
+   "runs": 2.0,
+   "trials": 256.0,
+   "failed": 32.0,
+   "successful": 32.0,
+   "f_k1": 12.0,
+   "s_k1": 11.0,
+   "g_k1": 110.0,
+   "f_k2": 5.0,
+   "s_k2": 5.0,
+   "f_change": 6.0,
+   "s_change": 6.0
+  },
+  "minimum": {
+   "runs": 1,
+   "trials": 128,
+   "failed": 18,
+   "successful": 8,
+   "f_k1": 0,
+   "s_k1": 0,
+   "g_k1": 0,
+   "f_k2": 0,
+   "s_k2": 0,
+   "f_change": 0,
+   "s_change": 0
+  },
+  "p_respond_median": 0.5,
+  "eligible_k1": 125,
+  "eligible_change": 121,
+  "eligible_k2": 113
+ }
+}
